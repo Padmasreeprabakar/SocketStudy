@@ -1,5 +1,6 @@
 # Ex.No:1a  			Study of Socket Programming
-
+### Name: Padmasree.P
+### Reg no: 212225225001
 ## Aim: 
 To perform a study on Socket Programming
 ## Introduction:
@@ -79,8 +80,6 @@ s.send("acknowledgement recived from the server".encode())
 ```
 ## output:
 <img width="815" height="418" alt="image" src="https://github.com/user-attachments/assets/d30255d6-0b34-472c-9993-3503b1fbb701" />
-
-
 
 ## Result:
 Thus the study of Socket Programming Completed Successfullyrogramming Completed Successfully
